@@ -3,7 +3,6 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 import Navbar from './components/Navbar';
-import { LanguageProvider } from './context/LanguageContext';
 import Hero from './components/Hero';
 import MarqueeBanner from './components/MarqueeBanner';
 import BrandStory from './components/BrandStory';
@@ -24,26 +23,24 @@ function App() {
     });
   }, []);
   return (
-    <LanguageProvider>
-      <div className="antialiased selection:bg-[#DAB66E] selection:text-[#3E2723] overflow-x-hidden w-full relative">
-        <div className="bg-noise"></div>
+    <div className="antialiased selection:bg-[#C2A75E] selection:text-[#222222] overflow-x-hidden w-full relative">
+      <div className="bg-noise"></div>
 
-        <Navbar />
+      <Navbar />
 
-        <main>
-          <Hero />
-          <MarqueeBanner />
-          <BrandStory />
-          <Experiences />
-          <WhyChooseUs />
-          <Gallery />
-          <Testimonials />
-          <Booking />
-        </main>
+      <main>
+        <Hero />
+        <MarqueeBanner />
+        <BrandStory />
+        <Experiences />
+        <WhyChooseUs />
+        <Gallery />
+        <Testimonials />
+        <Booking />
+      </main>
 
-        <Footer />
-      </div>
-    </LanguageProvider>
+      <Footer />
+    </div>
   );
 }
 
